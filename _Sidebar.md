@@ -1,6 +1,6 @@
 # Disciplines
 ## [[CAD]]
-- [[CAD - Naming conventions]]
+- [[CAD Naming conventions]]
 
 ## [[Mechanical]]
 - [[Size guide]]
@@ -10,9 +10,9 @@
 - [[How to make a CAN cable]]
 
 ## [[Software]]
-- [[Software - Naming Conventions]]
+- [[Software Naming Conventions]]
 
-## Outreach
+## [[Outreach]]
 - [[Sponsorship workflow]]
 - [[How to flip the doodle]]
 
