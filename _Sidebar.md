@@ -1,0 +1,5 @@
+- CAD
+- Mechanical
+- Electrical
+- Software
+- Outreach
